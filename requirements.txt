@@ -1,0 +1,9 @@
+qdrant-client
+sentence-transformers
+langchain
+langchain-community
+langchain-text-splitters
+pymupdf
+python-dotenv
+requests
+tqdm
